@@ -3,6 +3,8 @@ model_reasoning_summary = "detailed"
 approvals_reviewer = "auto_review"
 sandbox_mode = "workspace-write"
 approval_policy = "on-request"
+model_context_window = 500000
+#model_auto_compact_token_limit = 900000
 # this will fail if the model (right now just astra) doesn't support daybreak, so off by default
 daybreak = false
 

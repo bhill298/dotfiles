@@ -1,0 +1,39 @@
+{
+  "env": {
+    "BASH_DEFAULT_TIMEOUT_MS": 300000,
+    "BASH_MAX_TIMEOUT_MS": 3600000,
+    "CLAUDE_CODE_IDLE_COMPACT_MIN_TOKENS": 200000,
+    "CLAUDE_CODE_ATTRIBUTION_HEADER": 0,
+    "CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS": 1,
+    "CLAUDE_CODE_RETRY_WATCHDOG": 1,
+    "CLAUDE_CODE_RETRY_WATCHDOG_MAX_WAIT_MS": 1800000,
+    "CLAUDE_STREAM_IDLE_TIMEOUT_MS": 1800000,
+    "DISABLE_COST_WARNINGS": 1,
+    "DISABLE_ERROR_REPORTING": 1,
+    "DISABLE_FEEDBACK_COMMAND": 1
+  },
+  "permissions": {
+    "allow": [],
+    "deny": [],
+    "defaultMode": "auto"
+  },
+  "enableWorkflows": true,
+  "respondToBashCommands": false,
+  "autoCompactEnabled": true,
+  "autoCompactWindow": 500000,
+  "autoMemoryEnabled": false,
+  "skipWebFetchPreflight": true,
+  "feedbackDrafts": "off",
+  "feedbackSurveyRate": 0,
+  "promptCacheTtl": "1h",
+  "subagentPromptCacheTtl": "5m",
+  "awaySummaryEnabled": false,
+  "disableDeepLinkRegistration": true,
+  "skipDangerousModePermissionPrompt": true,
+  "promptSuggestionEnabled": true,
+  "showThinkingSummaries": true,
+  "outputStyle": "Proactive",
+  "spinnerTipsEnabled": false,
+  "idleCompaction": true,
+  "autoContinueAtUsageLimit": true
+}

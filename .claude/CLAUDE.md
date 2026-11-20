@@ -9,6 +9,9 @@
 - **Pushing**: Do not automatically push unless asked or more specific instructions say otherwise. If you need to test, e.g., workflows or CI pipelines that run on the remote, ask before pushing so you can iterate until these things work, like you would with normal tests.
 - **Whitespace**: Remove trailing whitespace from lines changed for the task. Verify with something like `git diff --check` (add `--cached` for staged changes) before committing.
 
+## Writing Style
+Any user-facing documentation, READMEs, etc. should be written in a non-AI human-like manner. Use the `my-voice` skill if available or a similar humanizer one if not. Lacking a skill, write in a manner that is natural and avoid common AI writing tells (em dashes, using constructions like "X, not Y", etc.).
+
 ## Testing and Verification
 
 - Run tests, linters, type checks, and builds relevant to the changes, following the project’s documented validation steps.

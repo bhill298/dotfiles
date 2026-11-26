@@ -142,6 +142,7 @@ set shiftwidth=4
 set expandtab
 set autoindent
 set tabpagemax=100
+" THIS BREAKS THINGS ON MACOS. COMMENT THIS OUT THERE
 set timeoutlen=1000 ttimeoutlen=10
 " line numbers
 set number

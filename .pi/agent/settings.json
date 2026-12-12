@@ -6,13 +6,14 @@
     "npm:@juicesharp/rpiv-ask-user-question",
     "npm:pi-claude-marketplace",
     "npm:pi-init",
-    "npm:pi-wtf",
     "npm:pi-mcp-extension",
     "npm:pi-local-agents-only",
     "npm:pi-updater",
     "npm:@tmustier/pi-raw-paste",
-    "npm:@koltmcbride/pi-loop",
-    "npm:pi-plan"
+    "npm:pi-prefix-cache-compaction",
+    "npm:@getpipher/vision",
+    "npm:pi-btw",
+    "npm:@trevonistrevon/pi-loop"
   ],
   "hideThinkingBlock": true,
   "enableInstallTelemetry": false,

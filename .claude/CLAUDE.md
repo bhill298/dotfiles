@@ -10,7 +10,12 @@
 - **Whitespace**: Remove trailing whitespace from lines changed for the task. Verify with something like `git diff --check` (add `--cached` for staged changes) before committing.
 
 ## Writing Style
-Any user-facing documentation, READMEs, etc. should be written in a non-AI human-like manner. Use the `my-voice` skill if available or a similar humanizer one if not. Lacking a skill, write in a manner that is natural and avoid common AI writing tells (em dashes, using constructions like "X, not Y", etc.).
+Any user-facing documentation, interfaces, writeups, responses, READMEs, etc. should be written in a non-AI human-like manner.
+- When creating user-facing interfaces (GUIs, websites, etc.) or creating writeups or documentation intended for humans, use the `edit-public-copy` skill if available.
+- You may use the `my-voice` skill if available or a similar humanizer one if not when talking to the user or generating user-facing things that should look like the user's writing.
+- You can utilize the `anyway` skill if available as an additional check.
+
+Lacking a skill, write in a manner that is natural and avoid common AI writing tells (em dashes, using constructions like "X, not Y", etc.).
 
 ## Testing and Verification
 

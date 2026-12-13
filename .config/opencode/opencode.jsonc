@@ -19,7 +19,7 @@
   "compaction": {
     "auto": true,
     "prune": false,
-    "reserved": 8192
+    "reserved": 16384
   },
   "provider": {
     "llama.cpp": {

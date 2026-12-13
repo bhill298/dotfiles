@@ -6,7 +6,6 @@
     "npm:@juicesharp/rpiv-ask-user-question",
     "npm:pi-claude-marketplace",
     "npm:pi-init",
-    "npm:pi-mcp-extension",
     "npm:pi-updater",
     "npm:@tmustier/pi-raw-paste",
     "npm:pi-prefix-cache-compaction",

@@ -10,6 +10,9 @@
     "indicators": "status"
   },
   "keybinds": {
+    "model.cycle_favorite": "f4",
+    "model.cycle_favorite_reverse": "f3",
+    "prompt.clear": "ctrl+alt+q",
     "leader": "ctrl+x",
     "app.exit": ["ctrl+c", "ctrl+d", "<leader>q"],
     "prompt.paste": {
@@ -19,10 +22,5 @@
       "fallthrough": false
     },
     "help.show": false
-  },
-  "keybinds": {
-    "model.cycle_favorite": "f4",
-    "model.cycle_favorite_reverse": "f3",
-    "prompt.clear": "ctrl+alt+q"
   }
 }

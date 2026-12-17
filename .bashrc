@@ -207,6 +207,26 @@ IP() {
   ifconfig -a "$iface" | head -2 | tail -1 | tr -s ' ' | cut -d' ' -f 3
 }
 
+backup_history() {
+  local h="${HISTFILE:-$HOME/.bash_history}"
+  local b="$h.bak"
+
+  if [[ -f "$h" ]]; then
+    if [[ ! -f "$b" ]]; then
+      cp "$h" "$b"
+    else
+      # GNU/Linux stat
+      local h_date=$(stat -L -c %Y "$h" 2> /dev/null)
+      local b_date=$(stat -L -c %Y "$b" 2> /dev/null)
+      # if .bash_history is more than 7 days newer than the backup, copy it
+      if (( h_date - b_date > 604800 )); then
+        cp "$h" "$b"
+      fi
+    fi
+  fi
+}
+#backup_history
+
 # if apt installed in Ubuntu, this will be in /usr/share/doc/fzf/examples/key-bindings.bash and /usr/share/bash-completion/completions/fzf
 # (Ctrl-R reverse cmd search, Ctrl-T regular search, Alt-C dir search) <prefix>**<TAB> for tab complete
 # `git clone https://github.com/junegunn/fzf .fzf` then `cd .fzf && ./install --bin && ln -s $HOME/bin/.fzf/bin/fzf $HOME/bin/fzf`

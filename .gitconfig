@@ -26,8 +26,8 @@
 	prune = true
 	pruneTags = true
 [user]
-	name = bhill298
 	email = bhill298@users.noreply.github.com
+	name = bhill
 [core]
 	editor = vim
 [filter "lfs"]

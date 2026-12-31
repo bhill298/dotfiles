@@ -41,7 +41,8 @@
             "output": ["text"]
           },
           "limit": {
-            "context": 1048576
+            "context": 1048576,
+            "output": 32768
           }
         }
       }

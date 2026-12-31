@@ -29,7 +29,7 @@
         "baseURL": "XXX/v1"
       },
       "models": {
-        "deepseek-v4.1-flash-1214": {
+        "deepseek": {
           "name": "Deepseek v4.1 Flash",
           "capabilities": {
             "reasoning": {
